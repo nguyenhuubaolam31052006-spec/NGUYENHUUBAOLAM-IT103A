@@ -1,0 +1,8 @@
+.one{
+    text-align: center;
+}
+.one .start {
+    color: white;
+    background-color: rgb(0, 145, 255);
+    border-radius: 10px;
+}
